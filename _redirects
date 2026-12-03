@@ -1,0 +1,5 @@
+# Old template page names -> new pages (the ! forces the redirect even if an old file is still deployed)
+/generic        /projects   301!
+/generic.html   /projects   301!
+/elements       /           301!
+/elements.html  /           301!
